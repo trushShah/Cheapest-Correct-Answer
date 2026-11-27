@@ -1,0 +1,6 @@
+Strategy,Accuracy (% ± SD),Cache Hit (%),Avg Latency (ms),p95 Latency (ms),Compute Saved (% ± SD)
+Always Large,68.33 ± 7.38,0.00,517.3,1124.2,0.00 ± 0.00
+Cache -> Large,67.67 ± 6.57,23.00,432.6,1123.6,23.00 ± 16.71
+Cache -> Small -> Large,51.50 ± 5.18,23.00,602.4,1654.8,47.72 ± 11.65
+Cache -> Small,30.66 ± 4.91,23.00,315.6,679.7,94.22 ± 1.26
+Always Small,30.67 ± 4.62,0.00,367.9,661.3,92.50 ± 0.00

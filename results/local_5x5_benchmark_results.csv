@@ -1,0 +1,26 @@
+workload,strategy,accuracy_%,cache_hit_%,small_calls,large_calls,avg_latency_ms,p95_latency_ms,total_gen_tokens,compute_saved_%
+high_repetition,Always Large,67.5,0.0,0,120,581.4,1257.5,294,0.0
+high_repetition,Always Small,30.83,0.0,120,0,478.1,1204.6,751,92.5
+high_repetition,Cache -> Large,67.5,50.0,0,60,354.1,1302.8,150,50.0
+high_repetition,Cache -> Small,32.5,50.0,60,0,321.7,1221.1,371,96.25
+high_repetition,Cache -> Small -> Large,52.5,50.0,60,38,559.2,2340.5,477,64.58
+low_repetition,Always Large,68.33,0.0,0,120,456.8,965.4,282,0.0
+low_repetition,Always Small,24.17,0.0,120,0,333.5,511.4,765,92.5
+low_repetition,Cache -> Large,68.33,7.5,0,111,445.7,995.3,258,7.5
+low_repetition,Cache -> Small,23.33,7.5,111,0,329.6,540.3,699,93.06
+low_repetition,Cache -> Small -> Large,52.5,7.5,111,64,604.9,1380.3,863,39.73
+mostly_easy,Always Large,75.83,0.0,0,120,453.8,968.3,300,0.0
+mostly_easy,Always Small,35.0,0.0,120,0,319.8,549.8,705,92.5
+mostly_easy,Cache -> Large,75.83,15.0,0,102,429.5,999.8,264,15.0
+mostly_easy,Cache -> Small,35.83,15.0,102,0,298.7,548.0,606,93.62
+mostly_easy,Cache -> Small -> Large,55.0,15.0,102,55,553.2,1381.9,776,47.79
+mostly_difficult,Always Large,56.67,0.0,0,120,578.6,1244.1,360,0.0
+mostly_difficult,Always Small,28.33,0.0,120,0,387.4,534.9,892,92.5
+mostly_difficult,Cache -> Large,57.5,15.0,0,102,529.5,1207.6,306,15.0
+mostly_difficult,Cache -> Small,28.33,15.0,102,0,374.6,576.6,757,93.62
+mostly_difficult,Cache -> Small -> Large,42.5,15.0,102,71,765.6,1652.3,1001,34.46
+mixed_realistic,Always Large,73.33,0.0,0,120,515.9,1185.9,349,0.0
+mixed_realistic,Always Small,35.0,0.0,120,0,320.5,505.6,733,92.5
+mixed_realistic,Cache -> Large,69.17,27.5,0,87,404.2,1112.6,259,27.5
+mixed_realistic,Cache -> Small,33.33,27.5,87,0,253.4,512.3,525,94.56
+mixed_realistic,Cache -> Small -> Large,55.0,27.5,87,51,529.2,1519.0,712,52.06
