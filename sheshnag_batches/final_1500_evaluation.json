@@ -1,0 +1,20 @@
+[
+  {
+    "Strategy": "Small -> Large (No Cache)",
+    "N": 1500,
+    "Accuracy_%": 67.07,
+    "Cache_Hit_%": 0.0,
+    "Small_Calls": 1046,
+    "Large_Calls": 1274,
+    "Compute_Saved_%": 9.84
+  },
+  {
+    "Strategy": "Cache -> Small -> Large",
+    "N": 1500,
+    "Accuracy_%": 65.53,
+    "Cache_Hit_%": 31.07,
+    "Small_Calls": 1031,
+    "Large_Calls": 809,
+    "Compute_Saved_%": 40.91
+  }
+]

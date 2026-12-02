@@ -7,7 +7,7 @@ import pandas as pd
 from openai import OpenAI
 from src.router import should_accept_small, SMALL_MODEL_COST, LARGE_MODEL_COST
 
-DEFAULT_SHESHNAG_URL = "https://sheshnag.dau.ac.in/v1"
+DEFAULT_SHESHNAG_URL = "https://sheshnag-api.dau.ac.in/v1"
 
 
 def check_live_models(api_key: str, base_url: str = DEFAULT_SHESHNAG_URL):
@@ -75,7 +75,7 @@ def build_stage2_escalation_batch(
     small_output_jsonl: str,
     ground_truth_jsonl: str,
     stage2_output_path: str,
-    large_model_id: str = "Qwen/Qwen3-8B",
+    large_model_id: str = "qwen3-8b-q4km",
 ):
     """
     Reads Sheshnag Stage-1 Small LLM batch outputs, applies the hybrid escalation gate,
@@ -103,8 +103,7 @@ def build_stage2_escalation_batch(
                     "messages": [{"role": "user", "content": row["prompt"]}],
                     "max_tokens": 8,
                     "temperature": 0.7,
-                    "top_p": 0.8,
-                    "chat_template_kwargs": {"enable_thinking": False},
+                    "top_p": 0.8
                 },
             })
 
